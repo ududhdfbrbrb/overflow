@@ -1,0 +1,13 @@
+body{
+        background-color: #08e2e2;
+        font-family: "Archivo Black", sans-serif;  
+}
+.visit-profile {
+    background-color: #1ecaca;
+    color: rgb(0, 0, 0);
+    border: 1px solid #350542;
+    border-radius: 10px;
+}
+.overflow-image {
+              background-color: #08e2e2;
+}
